@@ -1,0 +1,9 @@
+TFT Model 1 - Test Evaluation
+
+ Horizon       MAE      RMSE
+       1  8.317600 14.478566
+       2 13.571404 20.043059
+       3 18.291346 26.155619
+       4 22.649887 32.156717
+
+Checkpoint: best-tft.ckpt

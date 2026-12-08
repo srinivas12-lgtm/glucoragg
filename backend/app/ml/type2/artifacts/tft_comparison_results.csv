@@ -1,0 +1,3 @@
+model,min_encoder,max_encoder,horizon_steps,test_mae_mgdl,test_rmse_mgdl
+TFT_1h,4,12,6,26.74,36.41
+TFT_2h,8,24,6,42.21,53.08

@@ -1,0 +1,118 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root,
+:root[data-theme="light"] {
+  --gluco-bg: #F5F2E8;
+  --gluco-surface: #FAF8F2;
+  --gluco-card: #FFFFFF;
+  --gluco-ink: #0F0F11;
+  --gluco-blue: #2B59FF;
+  --gluco-lime: #C8F828;
+  --gluco-pink: #FF6B8B;
+  --gluco-yellow: #FFE885;
+  --gluco-blue-soft: #A6C8FF;
+  --gluco-border: 2px solid #0F0F11;
+}
+
+:root[data-theme="colorful"] {
+  --gluco-bg: #EBF3FF;
+  --gluco-surface: #FFFDF5;
+  --gluco-card: #FFFFFF;
+  --gluco-ink: #0F0F11;
+  --gluco-blue: #2B59FF;
+  --gluco-lime: #C8F828;
+  --gluco-pink: #FF6B8B;
+  --gluco-yellow: #FFE885;
+  --gluco-blue-soft: #A6C8FF;
+  --gluco-border: 2px solid #0F0F11;
+}
+
+:root[data-theme="dark"] {
+  --gluco-bg: #18181B;
+  --gluco-surface: #27272A;
+  --gluco-card: #202024;
+  --gluco-ink: #FAF8F2;
+  --gluco-blue: #4D74FF;
+  --gluco-lime: #C8F828;
+  --gluco-pink: #FF6B8B;
+  --gluco-yellow: #FFE885;
+  --gluco-blue-soft: #93B8FF;
+  --gluco-border: 2px solid #FAF8F2;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--gluco-bg);
+    color: var(--gluco-ink);
+    font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  .font-heading {
+    font-family: 'Bebas Neue', 'Anton', 'Oswald', 'sans-serif';
+    letter-spacing: 0.02em;
+  }
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #C7C3B7;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #0F0F11;
+}
+
+/* Reusable GLUCO design system components */
+.gluco-card {
+  background-color: var(--gluco-card);
+  border: 2px solid var(--gluco-ink);
+  border-radius: 1.5rem;
+}
+
+.gluco-segmented {
+  display: inline-flex;
+  align-items: center;
+  background-color: var(--gluco-surface);
+  border: 2px solid var(--gluco-ink);
+  border-radius: 1rem;
+  padding: 3px;
+}
+
+.card-border {
+  border: 2px solid #0F0F11;
+}
+
+.card-border-thick {
+  border: 2.5px solid #0F0F11;
+}
+
+.badge-sticker {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Bebas Neue', sans-serif;
+  border: 2px solid #0F0F11;
+}
+
+/* Chart customization overrides */
+.recharts-default-tooltip {
+  border: 2px solid #0F0F11 !important;
+  border-radius: 12px !important;
+  background-color: #FAF8F2 !important;
+  font-weight: 700 !important;
+}
